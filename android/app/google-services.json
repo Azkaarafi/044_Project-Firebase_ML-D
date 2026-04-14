@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "973148162130",
+    "project_id": "mobileprogramming-d2d3c",
+    "storage_bucket": "mobileprogramming-d2d3c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:973148162130:android:692ebc72301c8bfc19378b",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqRBojdQFj6z8cuxen6KXjv0lhjv-9FLo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
